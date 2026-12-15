@@ -1,0 +1,11 @@
+{
+ "$schema": "https://docs.page/schema.json",
+ "name": "Guías de datos de vivienda: Canadá (400 estudios de Aptología)",
+ "description": "400 estudios abiertos de vivienda en Canadá (Aptología, CC BY 4.0)",
+ "social": {
+  "github": "elbroker/aptologia-guias-canada-a4796"
+ },
+ "seo": {
+  "noindex": false
+ }
+}
