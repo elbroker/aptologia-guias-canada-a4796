@@ -1,7 +1,7 @@
 {
  "$schema": "https://docs.page/schema.json",
- "name": "Guías de datos de vivienda: Canadá (972 estudios de Aptología)",
- "description": "972 estudios abiertos de vivienda en Canadá (Aptología, CC BY 4.0)",
+ "name": "Guías de datos de vivienda: Argentina (1372 estudios de Aptología)",
+ "description": "1372 estudios abiertos de vivienda en Argentina (Aptología, CC BY 4.0)",
  "social": {
   "github": "elbroker/aptologia-guias-canada-a4796"
  },
